@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Camila Rocha | Nutricionista Online</title>
+  <meta name="description" content="Nutricionista online para emagrecimento, nutrição esportiva e reeducação alimentar. Plano alimentar personalizado e acompanhamento de verdade.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- CABEÇALHO + MENU -->
+  <header class="topo">
+    <div class="container topo__conteudo">
+      <a href="#inicio" class="logo">
+        <span class="logo__nome">Camila Rocha</span>
+        <span class="logo__cargo">Nutricionista</span>
+      </a>
+
+      <!-- Menu hambúrguer feito só com HTML + CSS (checkbox) -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-botao" aria-label="Abrir ou fechar o menu">
+        <span class="menu-botao__linha"></span>
+        <span class="menu-botao__linha"></span>
+        <span class="menu-botao__linha"></span>
+      </label>
+
+      <nav class="menu" aria-label="Menu principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#beneficios">Benefícios</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato">Contato</a>
+        <a href="#contato" class="botao botao--verde menu__cta">Agendar consulta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- FAIXA 1: HERO -->
+    <section id="inicio" class="faixa hero">
+      <div class="container hero__conteudo">
+        <div class="hero__texto">
+          <span class="etiqueta">Nutrição online</span>
+          <h1>Alimentação que combina com o seu objetivo</h1>
+          <p class="hero__subtitulo">Emagrecimento, performance esportiva e reeducação alimentar, com acompanhamento online e 100% personalizado.</p>
+          <div class="hero__acoes">
+            <a href="#contato" class="botao botao--laranja">Agendar minha consulta</a>
+            <span class="hero__nota">Atendimento por vídeo, de onde você estiver</span>
+          </div>
+        </div>
+        <div class="hero__imagem">
+          <img src="img/hero.jpg" alt="Prato colorido e saudável com legumes, frutas e grãos" width="520" height="440">
+        </div>
+      </div>
+    </section>
+
+    <!-- FAIXA 2: SOBRE MIM -->
+    <section id="sobre" class="faixa sobre">
+      <div class="container sobre__conteudo">
+        <div class="sobre__imagem">
+          <img src="img/camila.jpg" alt="Retrato da nutricionista Camila Rocha" width="400" height="460">
+        </div>
+        <div class="sobre__texto">
+          <span class="etiqueta">Sobre mim</span>
+          <h2>Oi, eu sou a Camila</h2>
+          <p>Sou nutricionista e ajudo pessoas a emagrecer, melhorar o desempenho nos treinos e criar uma relação mais leve com a comida, sem dietas malucas e sem terrorismo nutricional.</p>
+          <p>Cada plano é feito para a sua rotina, o seu gosto e o seu bolso. O acompanhamento é próximo, humano e 100% online.</p>
+          <ul class="numeros">
+            <li class="numeros__item">
+              <strong>+8</strong>
+              <span>anos de experiência</span>
+            </li>
+            <li class="numeros__item">
+              <strong>+500</strong>
+              <span>pacientes atendidos</span>
+            </li>
+            <li class="numeros__item">
+              <strong>CRN</strong>
+              <span>registro fictício 00000</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAIXA 3: SERVIÇOS -->
+    <section id="servicos" class="faixa faixa--verde servicos">
+      <div class="container">
+        <header class="faixa__titulo">
+          <span class="etiqueta">Serviços</span>
+          <h2>Escolha o acompanhamento ideal para você</h2>
+        </header>
+        <div class="cards">
+          <article class="card">
+            <div class="card__icone" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14z"/><path d="M5 19l8-8"/></svg>
+            </div>
+            <h3>Emagrecimento saudável</h3>
+            <p>Perda de peso com equilíbrio, sem dietas restritivas e sem efeito sanfona.</p>
+          </article>
+          <article class="card">
+            <div class="card__icone" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18"/><rect x="5" y="7" width="3" height="10" rx="1"/><rect x="16" y="7" width="3" height="10" rx="1"/></svg>
+            </div>
+            <h3>Nutrição esportiva</h3>
+            <p>Alimentação pensada para ganho de massa, energia e desempenho nos treinos.</p>
+          </article>
+          <article class="card">
+            <div class="card__icone" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M7 12h10"/></svg>
+            </div>
+            <h3>Reeducação alimentar</h3>
+            <p>Mude a relação com a comida aos poucos e construa hábitos que duram.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAIXA 4: VANTAGENS E BENEFÍCIOS -->
+    <section id="beneficios" class="faixa beneficios">
+      <div class="container">
+        <header class="faixa__titulo">
+          <span class="etiqueta">Benefícios</span>
+          <h2>Por que escolher a Camila</h2>
+        </header>
+        <ul class="beneficios__lista">
+          <li class="beneficio">
+            <div class="beneficio__icone" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>
+            </div>
+            <h3>Sem dietas restritivas</h3>
+            <p>Você come comida de verdade, com variedade e prazer.</p>
+          </li>
+          <li class="beneficio">
+            <div class="beneficio__icone" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>
+            </div>
+            <h3>100% online</h3>
+            <p>Consultas por vídeo, de qualquer lugar, sem deslocamento.</p>
+          </li>
+          <li class="beneficio">
+            <div class="beneficio__icone" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </div>
+            <h3>Horários flexíveis</h3>
+            <p>Agenda adaptada à sua rotina, inclusive à noite.</p>
+          </li>
+          <li class="beneficio">
+            <div class="beneficio__icone" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>
+            </div>
+            <h3>Plano feito para você</h3>
+            <p>Nada de cardápio genérico: tudo segue o seu objetivo.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FAIXA 5: COMO FUNCIONA -->
+    <section id="como-funciona" class="faixa faixa--verde passos">
+      <div class="container">
+        <header class="faixa__titulo">
+          <span class="etiqueta">Como funciona</span>
+          <h2>Em três passos simples</h2>
+        </header>
+        <ol class="passos__lista">
+          <li class="passo">
+            <span class="passo__numero">1</span>
+            <div class="passo__texto">
+              <h3>Agende</h3>
+              <p>Preencha o formulário e escolha o melhor horário.</p>
+            </div>
+          </li>
+          <li class="passo">
+            <span class="passo__numero">2</span>
+            <div class="passo__texto">
+              <h3>Consulta online</h3>
+              <p>Conversamos por vídeo sobre sua rotina, hábitos e objetivos.</p>
+            </div>
+          </li>
+          <li class="passo">
+            <span class="passo__numero">3</span>
+            <div class="passo__texto">
+              <h3>Receba e acompanhe</h3>
+              <p>Você recebe seu plano e conta com retornos e suporte.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FAIXA 6: DEPOIMENTOS -->
+    <section id="depoimentos" class="faixa depoimentos">
+      <div class="container">
+        <header class="faixa__titulo">
+          <span class="etiqueta">Depoimentos</span>
+          <h2>Quem já passou por aqui</h2>
+        </header>
+        <div class="depoimentos__lista">
+          <figure class="depoimento">
+            <blockquote>"Perdi 8 kg em 4 meses sem passar fome. Pela primeira vez uma dieta coube na minha rotina."</blockquote>
+            <figcaption>
+              <span class="depoimento__avatar" aria-hidden="true">M</span>
+              <span class="depoimento__autor">
+                <strong>Mariana S.</strong>
+                <span>Emagrecimento</span>
+              </span>
+            </figcaption>
+          </figure>
+          <figure class="depoimento">
+            <blockquote>"Ganhei massa e energia nos treinos, com um cardápio que eu realmente consigo seguir."</blockquote>
+            <figcaption>
+              <span class="depoimento__avatar" aria-hidden="true">R</span>
+              <span class="depoimento__autor">
+                <strong>Rafael T.</strong>
+                <span>Nutrição esportiva</span>
+              </span>
+            </figcaption>
+          </figure>
+          <figure class="depoimento">
+            <blockquote>"Aprendi a comer sem culpa. Minha relação com a comida mudou de verdade."</blockquote>
+            <figcaption>
+              <span class="depoimento__avatar" aria-hidden="true">J</span>
+              <span class="depoimento__autor">
+                <strong>Juliana P.</strong>
+                <span>Reeducação alimentar</span>
+              </span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAIXA 7: CONTATO COM FORMULÁRIO -->
+    <section id="contato" class="faixa contato">
+      <div class="container contato__conteudo">
+        <div class="contato__texto">
+          <h2>Dê o primeiro passo hoje</h2>
+          <p>Preencha o formulário e eu entro em contato para agendar a sua consulta. Respondo em até 24h.</p>
+          <p>Prefere conversar antes? Chame no WhatsApp ou mande um e-mail.</p>
+        </div>
+
+        <!-- data-netlify="true": o Netlify recebe os envios automaticamente depois de publicado -->
+        <form class="formulario" name="contato" method="POST" action="/obrigado.html" data-netlify="true" netlify-honeypot="campo-robo">
+          <input type="hidden" name="form-name" value="contato">
+          <p class="formulario__robo">
+            <label>Não preencha este campo: <input type="text" name="campo-robo"></label>
+          </p>
+
+          <div class="campo">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome" autocomplete="name" required>
+          </div>
+          <div class="campo">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="voce@email.com" autocomplete="email" required>
+          </div>
+          <div class="campo">
+            <label for="whatsapp">WhatsApp</label>
+            <input type="tel" id="whatsapp" name="whatsapp" placeholder="(11) 90000-0000" autocomplete="tel" required>
+          </div>
+          <div class="campo">
+            <label for="objetivo">Objetivo</label>
+            <select id="objetivo" name="objetivo" required>
+              <option value="" disabled selected>Escolha uma opção</option>
+              <option value="emagrecimento">Emagrecimento</option>
+              <option value="esportiva">Nutrição esportiva</option>
+              <option value="reeducacao">Reeducação alimentar</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte um pouco sobre você"></textarea>
+          </div>
+          <button type="submit" class="botao botao--laranja botao--cheio">Quero começar agora</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FAIXA 8: RODAPÉ -->
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape__topo">
+        <div class="rodape__marca">
+          <strong>Camila Rocha</strong>
+          <span>Nutricionista · CRN 00000 (fictício)</span>
+          <span>Atendimento 100% online</span>
+        </div>
+        <nav class="rodape__links" aria-label="Contato e redes sociais">
+          <a href="#contato">Instagram</a>
+          <a href="#contato">WhatsApp</a>
+          <a href="mailto:contato@camilarocha.com.br">contato@camilarocha.com.br</a>
+        </nav>
+      </div>
+      <p class="rodape__copy">© 2026 Camila Rocha, Nutricionista. Site fictício criado para atividade acadêmica.</p>
+      <p class="rodape__copy rodape__credito">Fotos: <a href="https://unsplash.com/pt-br/@silverkblack?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Vitaly Gariev</a> - <a href="https://unsplash.com/pt-br/fotografias/um-sorrindo-mulher-com-oculos-em-um-office-APjRQ59peUg?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Profissional de Saúde</a>, 
+
+      <a href="https://unsplash.com/pt-br/@annapelzer?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Anna Pelzer</a> - <a href="https://unsplash.com/pt-br/fotografias/tigela-de-saladas-de-legumes-IGfIGP5ONV0?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Prato Saudável</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
